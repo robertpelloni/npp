@@ -6,3 +6,9 @@ go-port/libultra.h
 .jules/sessions/
 rust-port/target
 go-port/notepad-ultra
+
+# CMake build output (never track)
+build/
+**/build/
+CMakeCache.txt
+CMakeFiles/
